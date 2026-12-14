@@ -72,6 +72,16 @@ button:hover,.navbtn:hover{border-color:#aeb7c7} .active{background:var(--accent
 .feedback .katex{font-size:1em}
 .feedback span{line-height:1.6}
 
+
+.site-footer{
+  margin-top:32px;
+  padding:18px 0 8px;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:13px;
+  text-align:center;
+}
+
 </style>
 </head>
 <body>
@@ -332,4 +342,9 @@ window.addEventListener('load',()=>{
 const params=new URLSearchParams(location.search);
 if(params.get('topic')){active=params.get('topic');showPage('topics')} else renderTopic();
 </script>
+
+<footer class="site-footer">
+  &copy; 2026 Yutong Lu. All rights reserved.
+</footer>
+
 </body></html>
